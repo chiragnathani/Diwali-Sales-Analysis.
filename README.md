@@ -27,5 +27,4 @@ This project analyzes Diwali sales data to understand customer purchasing behavi
 ## Business Value
 The analysis provides insights that can support targeted marketing campaigns, inventory management and customer engagement strategies.
 
-## Acknowledgement
-Guided project based on Rishabh Mishra's Diwali Sales Analysis.
+
