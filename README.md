@@ -1,4 +1,31 @@
-# Python_Diwali_Sales_Analysis
-Python project for beginners- Analyze Diwali sales data to improve customer experience and sales
+# Diwali Sales Analysis | Python
 
-## Watch complete tutorial video: https://www.youtube.com/watch?v=KgCgpCIOkIs
+## Project Overview
+This project analyzes Diwali sales data to understand customer purchasing behaviour, identify high-performing product categories and explore regional sales trends.
+
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## Project Objectives
+- Analyze customer demographics and purchasing patterns.
+- Identify top-performing states and product categories.
+- Understand customer preferences across different age groups.
+- Support data-driven marketing and inventory decisions.
+
+## Key Analysis
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis (EDA)
+- Customer Segmentation
+- Sales Trend Analysis
+- Data Visualization
+
+## Business Value
+The analysis provides insights that can support targeted marketing campaigns, inventory management and customer engagement strategies.
+
+## Acknowledgement
+Guided project based on Rishabh Mishra's Diwali Sales Analysis.
